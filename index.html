@@ -636,10 +636,16 @@ var GOOGLE_REVIEWS_URL = "https://www.google.com/maps/search/?api=1&query=Tune+M
   $$("#mobileMenu a").forEach(function(a){a.addEventListener("click", function(){menu.classList.remove("open");menuBtn.setAttribute("aria-expanded","false")})});
 
   /* Image placeholders: if the file at data-img exists, swap it in. */
+   /* Image placeholders: tries .jpg, .jpeg, .png and .webp for each photo */
   $$(".ph[data-img]").forEach(function(el){
-    var img = new Image();
-    img.onload = function(){ el.style.backgroundImage = "url('" + el.dataset.img + "')"; el.classList.add("has-img"); };
-    img.src = el.dataset.img;
+    var base = el.dataset.img.replace(/\.(jpe?g|png|webp)$/i, "");
+    (function tryNext(exts){
+      if(!exts.length) return;
+      var img = new Image();
+      img.onload = function(){ el.style.backgroundImage = "url('" + img.src + "')"; el.classList.add("has-img"); };
+      img.onerror = function(){ tryNext(exts.slice(1)); };
+      img.src = base + "." + exts[0];
+    })(["jpg","jpeg","png","webp","JPG","PNG"]);
   });
 
   /* Gallery filter */
