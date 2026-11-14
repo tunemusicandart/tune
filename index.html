@@ -480,7 +480,7 @@ footer.site a:hover{text-decoration:underline}
       <h2>Kota Kemuning parents, in their own words.</h2>
       <p>Rated 4.5+ on Google, with reviews verified by Trustindex.</p>
     </div>
-    <!-- LIVE GOOGLE REVIEWS: the Trustindex widget loads here once TRUSTINDEX_SCRIPT_SRC is set in the script at the bottom. -->
+    <!-- LIVE GOOGLE REVIEWS: the Elfsight widget loads here using ELFSIGHT_APP_ID in the script at the bottom. -->
     <div id="liveReviews" aria-live="polite"></div>
     <!-- Fallback cards, shown until the live widget loads (and if it ever fails).
          TODO before launch: replace each quote with the verbatim text of that reviewer's Google review. -->
@@ -648,10 +648,9 @@ footer.site a:hover{text-decoration:underline}
 var WHATSAPP_NUMBER = "601139348200"; /* Taken from the phone number on tunemusicart.com. Confirm it is WhatsApp-enabled; if not, replace it (digits only, with country code). */
 var PROGRAM_PREFILL = true;
 
-/* LIVE GOOGLE REVIEWS (Trustindex). In your Trustindex dashboard, open your widget, choose "Get code",
-   and copy ONLY the address inside src='...' of the <script> tag. Paste it between the quotes.
-   Leave empty to keep showing the fallback review cards. */
-var TRUSTINDEX_SCRIPT_SRC = "";
+/* LIVE GOOGLE REVIEWS (Elfsight). This is the widget ID from your Elfsight embed code: the part of
+   class="elfsight-app-..." after "elfsight-app-". Leave empty to keep showing the fallback review cards. */
+var ELFSIGHT_APP_ID = "41b24833-99aa-471d-8cd8-9203119fb5e5";
 
 /* Link for the "Read all our reviews on Google" button. Replace with your Google Business Profile
    review link (Google Business Profile > "Get more reviews" > copy link). The default opens a Maps search. */
@@ -673,16 +672,20 @@ var GOOGLE_REVIEWS_URL = "https://www.google.com/maps/search/?api=1&query=Tune+M
     im.src = list[0];
   })(["images/logo.svg","images/logo.png","images/logo.webp"]);
 
-  /* Live Google reviews via Trustindex; fallback cards hide once the widget has rendered */
+  /* Live Google reviews via Elfsight; fallback cards hide once the widget has rendered */
   $("#allReviews").href = GOOGLE_REVIEWS_URL;
   var live = $("#liveReviews"), fallback = $("#staticReviews");
-  if(TRUSTINDEX_SCRIPT_SRC){
-    var ti = document.createElement("script");
-    ti.src = TRUSTINDEX_SCRIPT_SRC; ti.async = true; ti.defer = true;
-    live.appendChild(ti);
+  if(ELFSIGHT_APP_ID){
+    var box = document.createElement("div");
+    box.className = "elfsight-app-" + ELFSIGHT_APP_ID;
+    box.setAttribute("data-elfsight-app-lazy", "");
+    live.appendChild(box);
+    var es = document.createElement("script");
+    es.src = "https://elfsightcdn.com/platform.js"; es.async = true;
+    document.body.appendChild(es);
     new MutationObserver(function(){
-      if(live.children.length > 1){ fallback.style.display = "none"; }
-    }).observe(live, {childList:true, subtree:true});
+      if(box.children.length > 0){ fallback.style.display = "none"; }
+    }).observe(box, {childList:true, subtree:true});
   }
 
   /* Footer year */
