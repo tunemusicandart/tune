@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tune Music & Art Centre</title>
+<meta name="description" content="Music classes, art classes, daycare and tuition under one roof in Kota Kemuning, Shah Alam. Patient teachers, exam-ready progress, and a free trial class for your child.">
+<meta property="og:title" content="Tune Music & Art Centre | Where young minds grow">
+<meta property="og:description" content="Piano, ukulele, drums, drawing, painting, daycare and tuition in Kota Kemuning. Book a free trial class.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d2455">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Tune Music & Art Centre","url":"https://tunemusicart.com/","description":"Music classes, art classes, daycare and tuition in Kota Kemuning, Shah Alam.","telephone":"+601139348200","email":"tunemusicandart@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1-13-2, Jalan Anggerik Vanilla X 31/X","addressLocality":"Kota Kemuning, Shah Alam","addressRegion":"Selangor","postalCode":"40460","addressCountry":"MY"},"sameAs":["https://www.facebook.com/TuneMusicAndArtCentre/","https://www.instagram.com/tunemusicandart/","https://www.youtube.com/@tunemusicandart"]}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ffc83d'/%3E%3Cpath d='M26 18v22.5a6 6 0 1 1-4-5.6V16l22-4v22.5a6 6 0 1 1-4-5.6V15.6z' fill='%231d2455'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout concept: a playful, colour-blocked one-pager. Rounded "sticker" shapes, a tilted hero photo frame,
+   and one colour per programme (music = indigo, art = teal, daycare = sun) so parents can scan by interest. */
+:root{
+  --ink:#1d2455;
+  --ink-soft:#4a5173;
+  --bg:#fafbff;
+  --surface:#ffffff;
+  --sky:#e8f1ff;
+  --line:#dde3f5;
+  --sun:#ffc83d;
+  --sun-deep:#f5b000;
+  --coral:#cf3b27;
+  --coral-soft:#ffe6e1;
+  --teal:#0e7c70;
+  --teal-soft:#d9f4ef;
+  --indigo-soft:#e4e7ff;
+  --sun-soft:#fff1c7;
+  --font-display:"Fredoka","Trebuchet MS",system-ui,sans-serif;
+  --font-body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --radius:22px;
+  --shadow:0 10px 30px rgba(29,36,85,.10);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:100%;max-width:1160px;margin-inline:auto;padding-inline:20px}
+section{padding-block:clamp(56px,9vw,104px)}
+.eyebrow{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:14px}
+.section-head{max-width:680px;margin-bottom:44px}
+.section-head h2{font-size:clamp(2rem,4.6vw,3rem)}
+.section-head p{margin-top:16px;color:var(--ink-soft);font-size:1.08rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 1rem/1.2 var(--font-body);padding:16px 26px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;min-height:52px}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--sun);color:var(--ink);box-shadow:0 6px 0 var(--sun-deep)}
+.btn-primary:hover{box-shadow:0 8px 0 var(--sun-deep)}
+.btn-primary:active{transform:translateY(3px);box-shadow:0 2px 0 var(--sun-deep)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-wa{background:#128c4a;color:#fff}
+.btn-wa:hover{background:#0f7a40}
+.btn-sm{padding:11px 20px;min-height:44px;font-size:.95rem}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(250,251,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--font-display);font-weight:600;font-size:1.2rem;line-height:1.05}
+.brand small{display:block;font-family:var(--font-body);font-weight:500;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.brand svg{flex:none}
+.logo-slot{display:inline-flex;align-items:center;justify-content:center;height:46px;min-width:140px;padding:0 14px;border:2px dashed #7d86bd;border-radius:12px;background:var(--sky);color:var(--ink-soft);font:700 .7rem/1.2 var(--font-body);letter-spacing:.1em;text-transform:uppercase;text-align:center}
+.logo-slot img{display:block;height:46px;width:auto;max-width:200px;object-fit:contain}
+.logo-slot.has-logo{border:0;background:none;min-width:0;padding:0}
+.nav-links{display:none;align-items:center;gap:28px;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.97rem;padding:8px 2px;border-bottom:3px solid transparent}
+.nav-links a:hover{border-bottom-color:var(--sun)}
+.nav-cta{display:none}
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border:2px solid var(--ink);border-radius:14px;background:transparent;color:var(--ink);cursor:pointer}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg)}
+.mobile-menu.open{display:block}
+.mobile-menu ul{list-style:none;margin:0;padding:12px 20px 20px;display:grid;gap:4px}
+.mobile-menu a{display:block;padding:14px 4px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+.mobile-menu .btn{margin-top:14px;width:100%}
+@media(min-width:900px){
+  .nav-links,.nav-cta{display:flex}
+  .menu-btn,.mobile-menu{display:none!important}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding-block:clamp(40px,7vw,88px) clamp(56px,8vw,96px)}
+.hero::before{content:"";position:absolute;right:-140px;top:-120px;width:520px;height:520px;border-radius:50%;background:var(--sun-soft);z-index:0}
+.hero::after{content:"";position:absolute;left:-90px;bottom:-110px;width:300px;height:300px;border-radius:50%;background:var(--teal-soft);z-index:0}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:48px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr;gap:64px}}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:2px solid var(--ink);border-radius:999px;padding:7px 16px 7px 12px;font-weight:600;font-size:.88rem;margin-bottom:22px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:600}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--sun) 62%);padding-inline:4px;margin-inline:-4px}
+.hero .sub{margin-top:22px;font-size:1.15rem;color:var(--ink-soft);max-width:540px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-note{margin-top:20px;font-size:.92rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.showcase{position:relative}
+.frame{position:relative;border-radius:34px;padding:12px;background:var(--surface);border:3px solid var(--ink);box-shadow:12px 12px 0 var(--ink);transform:rotate(1.6deg)}
+.frame .ph{aspect-ratio:4/5;border-radius:24px}
+.sticker{position:absolute;display:flex;align-items:center;gap:10px;background:var(--surface);border:2px solid var(--ink);border-radius:18px;padding:10px 14px;font-weight:700;font-size:.9rem;box-shadow:4px 4px 0 var(--ink)}
+.sticker.s1{left:-14px;bottom:44px;transform:rotate(-4deg)}
+.sticker.s2{right:-10px;top:30px;transform:rotate(3deg);background:var(--sun)}
+.sticker .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none}
+@media(max-width:520px){.sticker.s1{left:-6px}.sticker.s2{right:-4px}}
+
+/* Image placeholders: drop a file at the data-img path and it replaces the pattern automatically. */
+.ph{position:relative;width:100%;border-radius:var(--radius);overflow:hidden;background-color:var(--sky);background-size:cover;background-position:center;display:flex;align-items:flex-end;isolation:isolate}
+.ph::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(circle at 20% 25%,rgba(255,255,255,.65) 0 14%,transparent 15%),
+  radial-gradient(circle at 80% 75%,rgba(255,255,255,.45) 0 22%,transparent 23%),
+  repeating-linear-gradient(45deg,rgba(29,36,85,.05) 0 12px,transparent 12px 24px)}
+.ph .ph-label{margin:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.94);color:var(--ink);font-size:.78rem;font-weight:600;padding:7px 12px;border-radius:999px;max-width:calc(100% - 28px)}
+.ph.has-img::before{display:none}
+.ph.has-img .ph-label{display:none}
+.ph[data-tone="music"]{background-color:#cfd5ff}
+.ph[data-tone="art"]{background-color:#bfeee6}
+.ph[data-tone="care"]{background-color:#ffe39a}
+.ph[data-tone="work"]{background-color:#ffd3cb}
+
+/* Trust strip */
+.trust{background:var(--ink);color:#fff;padding-block:28px}
+.trust .wrap{display:grid;gap:22px;align-items:center}
+@media(min-width:820px){.trust .wrap{grid-template-columns:auto 1fr auto;gap:40px}}
+.rating{display:flex;align-items:center;gap:14px}
+.rating .num{font-family:var(--font-display);font-size:2.6rem;font-weight:600;line-height:1}
+.stars{display:flex;gap:2px;color:var(--sun)}
+.rating small{display:block;font-size:.8rem;color:#c9cfee}
+.trust .claim{font-family:var(--font-display);font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:500;line-height:1.25}
+.verified{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:10px 16px;font-weight:600;font-size:.88rem}
+
+/* Services */
+.services{background:var(--surface)}
+.cards{display:grid;gap:22px}
+@media(min-width:860px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{display:flex;flex-direction:column;gap:16px;border-radius:var(--radius);padding:14px 14px 28px;border:2px solid var(--ink);background:var(--bg);transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-6px);box-shadow:8px 8px 0 var(--ink)}
+.card .ph{aspect-ratio:16/10;border-radius:16px}
+.card .body{padding:6px 14px 0;display:flex;flex-direction:column;gap:12px;flex:1}
+.card .chip{align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.card h3{font-size:1.65rem}
+.card p{color:var(--ink-soft);font-size:.99rem}
+.card ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.card li{font-size:.86rem;font-weight:600;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:5px 12px}
+.card .link{margin-top:auto;padding-top:8px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.card .link:hover{text-decoration:underline;text-underline-offset:4px}
+.card.music{background:var(--indigo-soft)} .card.music .chip{background:var(--ink);color:#fff}
+.card.art{background:var(--teal-soft)} .card.art .chip{background:var(--teal);color:#fff}
+.card.care{background:var(--sun-soft)} .card.care .chip{background:var(--ink);color:var(--sun)}
+
+.workshops{margin-top:28px;display:grid;gap:22px;align-items:center;background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px 24px}
+@media(min-width:860px){.workshops{grid-template-columns:1fr auto;padding:34px 40px;gap:40px}}
+.workshops h3{font-size:1.6rem;color:var(--sun);margin-bottom:8px}
+.workshops p{color:#d7dcf6;max-width:60ch}
+.wchips{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.wchips li{font-size:.84rem;font-weight:600;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 12px}
+
+/* Why */
+.why-grid{display:grid;gap:22px}
+@media(min-width:860px){.why-grid{grid-template-columns:repeat(3,1fr);gap:28px}}
+.why{display:flex;flex-direction:column;gap:14px;padding:30px 28px;border-radius:var(--radius);background:var(--surface);border:2px solid var(--line)}
+.why .icon{width:60px;height:60px;border-radius:18px;display:grid;place-items:center}
+.why h3{font-size:1.4rem}
+.why p{color:var(--ink-soft)}
+.why .proof{margin-top:auto;padding-top:10px;font-weight:600;font-size:.9rem;border-top:2px dashed var(--line);padding-top:14px}
+
+/* Gallery */
+.gallery{background:var(--sky)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.tab{font:600 .94rem var(--font-body);padding:11px 20px;border-radius:999px;border:2px solid var(--ink);background:var(--surface);color:var(--ink);cursor:pointer;min-height:44px}
+.tab[aria-pressed="true"]{background:var(--ink);color:#fff}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:860px){.grid{grid-template-columns:repeat(4,1fr)}}
+.grid .ph{aspect-ratio:1/1}
+.grid .tall{aspect-ratio:3/4}
+@media(min-width:860px){.grid .tall{grid-row:span 2;aspect-ratio:auto;min-height:100%}}
+.grid figure[hidden]{display:none}
+.grid figure{margin:0;display:contents}
+.gallery-note{margin-top:22px;font-size:.92rem;color:var(--ink-soft)}
+
+/* Testimonials */
+.quotes{display:grid;gap:20px}
+@media(min-width:760px){.quotes{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.quotes{grid-template-columns:repeat(6,1fr)}.quote:nth-child(-n+2){grid-column:span 3}.quote:nth-child(n+3){grid-column:span 2}}
+.quote{display:flex;flex-direction:column;gap:18px;background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:26px 26px 22px}
+.quote:nth-child(odd){transform:rotate(-.5deg)}
+.quote:nth-child(even){transform:rotate(.5deg)}
+.quote blockquote{margin:0;font-size:1.04rem}
+.quote footer{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.who{display:flex;align-items:center;gap:12px}
+.avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--font-display);font-weight:600;color:var(--ink)}
+.who strong{display:block;line-height:1.2}
+.who span{font-size:.82rem;color:var(--ink-soft)}
+.g-badge{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;color:#0b6b3a;background:#dcf5e6;padding:5px 10px;border-radius:999px}
+.quote .stars{color:#e59b00}
+
+/* FAQ */
+.faq{background:var(--surface)}
+.faq .wrap{display:grid;gap:40px}
+@media(min-width:900px){.faq .wrap{grid-template-columns:.8fr 1.2fr;gap:64px}}
+details{border-bottom:2px solid var(--line)}
+details:first-of-type{border-top:2px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 4px;font-family:var(--font-display);font-size:1.2rem;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary .plus{flex:none;width:36px;height:36px;border-radius:50%;background:var(--sun);display:grid;place-items:center;transition:transform .2s ease}
+details[open] summary .plus{transform:rotate(45deg)}
+details .answer{padding:0 4px 24px;color:var(--ink-soft);max-width:62ch}
+
+/* Contact */
+.contact{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:rgba(255,200,61,.14)}
+.contact .wrap{position:relative;display:grid;gap:44px}
+@media(min-width:900px){.contact .wrap{grid-template-columns:1fr 1fr;gap:72px;align-items:start}}
+.contact h2{font-size:clamp(2.1rem,5vw,3.3rem)}
+.contact .lead{margin-top:18px;color:#d7dcf6;font-size:1.1rem;max-width:480px}
+.contact ul{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.contact li{display:flex;gap:12px;align-items:flex-start;color:#eef0ff}
+.contact li svg{flex:none;margin-top:3px;color:var(--sun)}
+.contact .btn-wa{margin-top:30px}
+.form{background:var(--surface);color:var(--ink);border-radius:28px;padding:28px 24px;display:grid;gap:18px;box-shadow:10px 10px 0 var(--sun)}
+.form h3{font-size:1.5rem}
+.field{display:grid;gap:7px}
+.field label{font-weight:700;font-size:.92rem}
+.field input,.field select{font:500 1rem var(--font-body);color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:14px 16px;min-height:52px;width:100%}
+.field input:focus,.field select:focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 4px var(--sun-soft)}
+.row{display:grid;gap:18px}
+@media(min-width:520px){.row{grid-template-columns:1fr 1fr}}
+.form .btn{width:100%}
+.form small{color:var(--ink-soft);font-size:.84rem;text-align:center}
+.form-result{display:none;background:var(--teal-soft);color:#0a4d45;border-radius:14px;padding:14px 16px;font-weight:600;font-size:.95rem}
+.form-result.show{display:block}
+.form-result a{color:#0a4d45}
+
+/* Footer */
+footer.site{background:#141a42;color:#c9cfee;padding-block:40px 110px;font-size:.92rem}
+footer.site .wrap{display:grid;gap:20px}
+@media(min-width:760px){footer.site .wrap{grid-template-columns:1fr auto;align-items:center}}
+footer.site .brand{color:#fff}
+footer.site .brand small{color:#9aa2d4}
+footer.site nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer.site a{text-decoration:none}
+footer.site a:hover{text-decoration:underline}
+
+/* Floating WhatsApp */
+.wa-float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:60;display:inline-flex;align-items:center;gap:10px;background:#128c4a;color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:14px 20px 14px 16px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.28);border:2px solid #fff}
+.wa-float:hover{background:#0f7a40}
+@media(max-width:480px){.wa-float span{display:none}.wa-float{padding:15px}}
+
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Tune Music & Art Centre, home">
+      <!-- LOGO: save your logo as images/logo.svg (or logo.png / logo.webp), about 46px tall. It replaces this placeholder automatically. -->
+      <span class="logo-slot" id="logoSlot">Your logo<br>goes here</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="#contact">Book a Free Trial</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="wrap"><a class="btn btn-primary" href="#contact">Book Your Child's Free Trial</a></div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <span class="hero-tag">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#e59b00" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+        Kota Kemuning's trusted enrichment hub
+      </span>
+      <h1>Where young minds <span class="hl">grow.</span></h1>
+      <p class="sub">Fresh, creative teaching styles for music, art and daycare, tailored to each learner. Patient teachers, small groups and a nurturing space in Kota Kemuning where learning feels like play.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact">Book a Free Trial Class</a>
+        <a class="btn btn-ghost" href="#services">Explore Programs</a>
+      </div>
+      <p class="hero-note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0e7c70" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        No commitment. Meet the teachers and see the classroom first.
+      </p>
+    </div>
+    <div class="showcase">
+      <div class="frame">
+        <div class="ph" data-img="images/hero-classroom.jpg" data-tone="care" role="img" aria-label="Children learning in a Tune Music &amp; Art Centre classroom">
+          <span class="ph-label">Photo: children mid-lesson (images/hero-classroom.jpg)</span>
+        </div>
+      </div>
+      <div class="sticker s1">
+        <span class="dot" style="background:var(--indigo-soft)"><svg width="18" height="18" viewBox="0 0 24 24" fill="#1d2455" aria-hidden="true"><path d="M9 3v11.6A3.5 3.5 0 1 0 11 18V8l8-1.6v6.2A3.5 3.5 0 1 0 21 16V3z"/></svg></span>
+        Ukulele exam passed
+      </div>
+      <div class="sticker s2">
+        <span class="dot" style="background:#fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-6 1-10 5-12 11l-1 4 4-1c6-2 10-6 11-12z"/><path d="M8 15l3 3"/></svg></span>
+        New painting today
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust" aria-label="Customer rating">
+  <div class="wrap">
+    <div class="rating">
+      <span class="num">4.5+</span>
+      <div>
+        <div class="stars" aria-label="4.5 out of 5 stars">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" opacity=".55"/></svg>
+        </div>
+        <small>Google rating from local parents</small>
+      </div>
+    </div>
+    <p class="claim">Kota Kemuning's Trusted Enrichment Hub</p>
+    <span class="verified">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7be0a6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>
+      Google reviews, Trustindex verified
+    </span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Our programmes</span>
+      <h2>One centre for music, art and after-school care.</h2>
+      <p>Pick one programme or combine them. Many families have their child join an art class, then stay on for homework guidance, with no extra trips across town.</p>
+    </div>
+    <div class="cards">
+      <article class="card music">
+        <div class="ph" data-img="images/service-music.jpg" data-tone="music" role="img" aria-label="Child playing the ukulele">
+          <span class="ph-label">Photo: child at the piano or ukulele</span>
+        </div>
+        <div class="body">
+          <span class="chip">Music Classes</span>
+          <h3>Play it, love it, pass it.</h3>
+          <p>Hands-on lessons for all ages and skill levels that start with songs your child wants to play, then build real technique and creativity step by step. Exam preparation is available when they're ready.</p>
+          <ul><li>Guitar</li><li>Ukulele</li><li>Drums</li><li>Piano</li><li>Exam prep</li></ul>
+          <a class="link" href="#contact" data-interest="Music Classes">Book a free music trial <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card art">
+        <div class="ph" data-img="images/service-art.jpg" data-tone="art" role="img" aria-label="Child painting in the art studio">
+          <span class="ph-label">Photo: child painting at the easel</span>
+        </div>
+        <div class="body">
+          <span class="chip">Art Classes</span>
+          <h3>Room to make a mess and a masterpiece.</h3>
+          <p>Guided projects across a range of mediums in a supportive setting, so young artists build skill and imagination together. Every child goes home with something they made and are proud of.</p>
+          <ul><li>Drawing</li><li>Painting</li><li>Creative expression</li></ul>
+          <a class="link" href="#contact" data-interest="Art Classes">Book a free art trial <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+      <article class="card care">
+        <div class="ph" data-img="images/service-daycare.jpg" data-tone="care" role="img" aria-label="Children doing homework with a tutor">
+          <span class="ph-label">Photo: homework time with a tutor</span>
+        </div>
+        <div class="body">
+          <span class="chip">Daycare &amp; Tuition</span>
+          <h3>Safe after school, caught up by evening.</h3>
+          <p>A nurturing, academic-focused space with small-group, home-style tuition and homework guidance, so you can focus on work while your child is cared for and catches up.</p>
+          <ul><li>Homework guidance</li><li>Small-group tuition</li><li>Nutritious meals</li><li>Music &amp; art access</li></ul>
+          <a class="link" href="#contact" data-interest="Daycare & Tuition">Ask about daycare places <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
+    </div>
+    <div class="workshops">
+      <div>
+        <h3>Holiday &amp; themed workshops</h3>
+        <p>Hands-on, interactive sessions with themed days, science experiments, storytelling and cooking classes. Open to learners who want to try something new.</p>
+        <ul class="wchips"><li>Themed days</li><li>Science experiments</li><li>Storytelling</li><li>Cooking classes</li></ul>
+      </div>
+      <a class="btn btn-primary" href="#contact" data-interest="Not sure yet">Ask About the Next Workshop</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Why parents choose us</span>
+      <h2>The kind of place your child asks to come back to.</h2>
+      <p>We are a neighbourhood centre built around one idea: children learn best when they feel safe, encouraged and a little bit delighted.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why">
+        <span class="icon" style="background:var(--coral-soft)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#cf3b27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9-9.2C1.6 8 4 4.5 7.5 4.5c2 0 3.5 1.2 4.5 2.8 1-1.6 2.5-2.8 4.5-2.8C20 4.5 22.4 8 21 11.8 19 16.600 12 21 12 21z"/></svg></span>
+        <h3>Patient &amp; Supportive Teachers</h3>
+        <p>No rushing, no pressure, no shouting over a wrong note. Our teachers explain things in different ways until it clicks, and they celebrate small wins so shy children find their confidence.</p>
+        <p class="proof">Parents mention our teachers' patience and dedication in their Google reviews.</p>
+      </div>
+      <div class="why">
+        <span class="icon" style="background:var(--indigo-soft)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.500-7.500"/></svg></span>
+        <h3>Exam-Ready Progress Without the Stress</h3>
+        <p>Steady practice plans and clear milestones help children walk into their music exams prepared and calm. They learn to enjoy the process, not just chase the certificate.</p>
+        <p class="proof">One of our young ukulele students sailed through his exam with flying colours.</p>
+      </div>
+      <div class="why">
+        <span class="icon" style="background:var(--teal-soft)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e7c70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+        <h3>All-in-One Convenience in Kota Kemuning</h3>
+        <p>Music, art, daycare and tuition under one roof means one drop-off, one pick-up and one team that knows your child. Daycare children even get unlimited access to our music and art facilities.</p>
+        <p class="proof">Responsive staff are another thing parents tell us they appreciate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Glimpse of us</span>
+      <h2>Snapshots of happy hearts.</h2>
+      <p>Modern spaces designed for creativity and learning: music rooms, art studio, tuition rooms and walls full of student artwork. Browse by space.</p>
+    </div>
+    <div class="tabs" role="group" aria-label="Filter gallery">
+      <button class="tab" data-filter="all" aria-pressed="true">All</button>
+      <button class="tab" data-filter="music" aria-pressed="false">Music Rooms</button>
+      <button class="tab" data-filter="art" aria-pressed="false">Art Studio</button>
+      <button class="tab" data-filter="care" aria-pressed="false">Daycare &amp; Tuition</button>
+      <button class="tab" data-filter="work" aria-pressed="false">Student Artwork</button>
+    </div>
+    <div class="grid" id="galleryGrid">
+      <figure data-cat="music"><div class="ph tall" data-img="images/gallery-piano-room.jpg" data-tone="music" role="img" aria-label="Piano room"><span class="ph-label">Piano room</span></div></figure>
+      <figure data-cat="art"><div class="ph" data-img="images/gallery-art-studio.jpg" data-tone="art" role="img" aria-label="Art studio"><span class="ph-label">Art studio</span></div></figure>
+      <figure data-cat="care"><div class="ph" data-img="images/gallery-homework-zone.jpg" data-tone="care" role="img" aria-label="Homework and tuition room"><span class="ph-label">Homework &amp; tuition room</span></div></figure>
+      <figure data-cat="work"><div class="ph" data-img="images/gallery-artwork-1.jpg" data-tone="work" role="img" aria-label="Student drawing"><span class="ph-label">Student drawing</span></div></figure>
+      <figure data-cat="music"><div class="ph" data-img="images/gallery-drum-room.jpg" data-tone="music" role="img" aria-label="Drum room"><span class="ph-label">Drum room</span></div></figure>
+      <figure data-cat="art"><div class="ph" data-img="images/gallery-painting-corner.jpg" data-tone="art" role="img" aria-label="Painting corner"><span class="ph-label">Painting corner</span></div></figure>
+      <figure data-cat="care"><div class="ph" data-img="images/gallery-daycare-play.jpg" data-tone="care" role="img" aria-label="Daycare activity area"><span class="ph-label">Daycare activity area</span></div></figure>
+      <figure data-cat="work"><div class="ph" data-img="images/gallery-artwork-2.jpg" data-tone="work" role="img" aria-label="Student painting"><span class="ph-label">Student painting</span></div></figure>
+    </div>
+    <p class="gallery-note">Want to see the rooms in person? Book a free trial and we'll show you around.</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Parent reviews</span>
+      <h2>Kota Kemuning parents, in their own words.</h2>
+      <p>Rated 4.5+ on Google, with reviews verified by Trustindex.</p>
+    </div>
+    <!-- LIVE GOOGLE REVIEWS: the Trustindex widget loads here once TRUSTINDEX_SCRIPT_SRC is set in the script at the bottom. -->
+    <div id="liveReviews" aria-live="polite"></div>
+    <!-- Fallback cards, shown until the live widget loads (and if it ever fails).
+         TODO before launch: replace each quote with the verbatim text of that reviewer's Google review. -->
+    <div class="quotes" id="staticReviews">
+      <figure class="quote" style="margin:0">
+        <div class="stars" aria-label="5 stars"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+        <blockquote>My 9-year-old Evan did really well in his ukulele exam, and the teachers' patience is a big part of why. He wants to practise at home now.</blockquote>
+        <footer><div class="who"><span class="avatar" style="background:var(--sun)">P</span><div><strong>Poh Yee</strong><span>Parent, Kota Kemuning</span></div></div><span class="g-badge">&#10003; Google Verified</span></footer>
+      </figure>
+      <figure class="quote" style="margin:0">
+        <div class="stars" aria-label="5 stars"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+        <blockquote>The teachers are dedicated and never make my kids feel rushed. They look forward to their weekly music and art classes.</blockquote>
+        <footer><div class="who"><span class="avatar" style="background:var(--teal-soft)">V</span><div><strong>Venus Tan</strong><span>Parent, Shah Alam</span></div></div><span class="g-badge">&#10003; Google Verified</span></footer>
+      </figure>
+      <figure class="quote" style="margin:0">
+        <div class="stars" aria-label="5 stars"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+        <blockquote>Friendly staff who reply quickly and a teacher who is clearly dedicated to the children.</blockquote>
+        <footer><div class="who"><span class="avatar" style="background:var(--coral-soft)">A</span><div><strong>Angeline Chen</strong><span>Parent</span></div></div><span class="g-badge">&#10003; Google Verified</span></footer>
+      </figure>
+      <figure class="quote" style="margin:0">
+        <div class="stars" aria-label="5 stars"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+        <blockquote>Patient teachers and a warm, welcoming centre. My child enjoys every class.</blockquote>
+        <footer><div class="who"><span class="avatar" style="background:var(--indigo-soft)">E</span><div><strong>Eunice Koh SW</strong><span>Parent</span></div></div><span class="g-badge">&#10003; Google Verified</span></footer>
+      </figure>
+      <figure class="quote" style="margin:0">
+        <div class="stars" aria-label="5 stars"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></div>
+        <blockquote>Dedicated teachers and helpful staff. We feel good about leaving our child here.</blockquote>
+        <footer><div class="who"><span class="avatar" style="background:var(--sun-soft)">S</span><div><strong>Sue Yin Goh</strong><span>Parent</span></div></div><span class="g-badge">&#10003; Google Verified</span></footer>
+      </figure>
+    </div>
+    <p style="margin-top:28px;text-align:center"><a class="btn btn-ghost btn-sm" id="allReviews" href="#" target="_blank" rel="noopener">Read all our reviews on Google <span aria-hidden="true">&rarr;</span></a></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Questions parents ask</span>
+      <h2 style="font-size:clamp(2rem,4.4vw,2.9rem)">Good to know before you book.</h2>
+      <p style="margin-top:16px;color:var(--ink-soft)">Can't find your question? Message us on WhatsApp and a real person will reply.</p>
+      <a class="btn btn-wa btn-sm" style="margin-top:22px" href="#" data-wa="Hi Tune! I have a question about your classes.">Chat With Our Team on WhatsApp</a>
+    </div>
+    <div>
+      <details>
+        <summary>What ages do you teach?<span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="answer">We welcome children and learners of all ages. Tell us your child's age and experience when you enquire, and we'll suggest the class and teacher that fit best.</div>
+      </details>
+      <details>
+        <summary>How does the free trial class work?<span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="answer">Fill in the short form or message us on WhatsApp with your child's age, the programme they're curious about and a day that suits you. We'll confirm a time, and your child tries a class with one of our teachers. There's no obligation to sign up afterwards.</div>
+      </details>
+      <details>
+        <summary>Do you prepare students for music exams?<span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="answer">Yes. Exam preparation is part of our music programme, and our students have gone on to do well in their exams. Ask us on WhatsApp which exam board and grade suit your child's instrument and level.</div>
+      </details>
+      <details>
+        <summary>Does my child need their own instrument?<span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="answer">Tell us which instrument your child wants to try when you enquire. We'll confirm what, if anything, to bring to the trial and advise on what to practise on at home once they decide to continue.</div>
+      </details>
+      <details>
+        <summary>Do you run workshops?<span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="answer">Yes. We run hands-on, interactive workshops such as themed days, science experiments, storytelling and cooking classes. Message us to hear about the next one.</div>
+      </details>
+      <details>
+        <summary>Where are you located?<span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="answer">1-13-2, Jalan Anggerik Vanilla X 31/X, Kota Kemuning, 40460 Shah Alam, Selangor. <a href="https://www.google.com/maps/search/?api=1&query=Tune+Music+%26+Art+Centre+Kota+Kemuning" target="_blank" rel="noopener">Open in Google Maps</a>.</div>
+      </details>
+      <details>
+        <summary>What are the daycare and tuition hours?<span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="answer">Our daycare and tuition run around the school day, with safe after-school care and homework guidance. Places and timetables can change, so message us for the current schedule and availability.</div>
+      </details>
+      <details>
+        <summary>Can my child do daycare and a music or art class together?<span class="plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2455" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="answer">Yes, and many families do exactly that. It saves a trip, and your child moves from homework time to a class they enjoy in the same building. Tell us what you'd like in the enquiry form and we'll work out a schedule.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="color:var(--sun)">Free trial class</span>
+      <h2>Let your child try it. We'll take care of the rest.</h2>
+      <p class="lead">Tell us a little about your child and we'll reply on WhatsApp to confirm a free trial class at a time that suits your family.</p>
+      <ul>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>1-13-2, Jalan Anggerik Vanilla X 31/X, Kota Kemuning, 40460 Shah Alam, Selangor</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Free trial for music, art and daycare enquiries</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.800 7L3 21l2-6A8 8 0 1 1 21 12z"/></svg><span><a href="tel:+601139348200" style="font-weight:600">+60 11-3934 8200</a><br><a href="mailto:tunemusicandart@gmail.com">tunemusicandart@gmail.com</a></span></li>
+      </ul>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:30px">
+        <a class="btn btn-wa" href="#" data-wa="Hi Tune! I'd like to book a free trial class for my child.">Chat With Our Team on WhatsApp</a>
+        <a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="https://www.google.com/maps/search/?api=1&query=Tune+Music+%26+Art+Centre+Kota+Kemuning" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+      <p style="margin-top:22px;font-size:.92rem;color:#c9cfee">Follow us:
+        <a href="https://www.facebook.com/TuneMusicAndArtCentre/" target="_blank" rel="noopener">Facebook</a> &middot;
+        <a href="https://www.instagram.com/tunemusicandart/" target="_blank" rel="noopener">Instagram</a> &middot;
+        <a href="https://www.youtube.com/@tunemusicandart" target="_blank" rel="noopener">YouTube</a></p>
+    </div>
+
+    <form class="form" id="inquiryForm" novalidate>
+      <h3>Book your child's free trial</h3>
+      <div class="field">
+        <label for="parentName">Your name</label>
+        <input id="parentName" name="parentName" type="text" autocomplete="name" placeholder="e.g. Mrs Lim" required>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="childAge">Child's age</label>
+          <select id="childAge" name="childAge" required>
+            <option value="">Select age</option>
+            <option>3-4 years</option><option>5-6 years</option><option>7-9 years</option>
+            <option>10-12 years</option><option>13-17 years</option><option>Adult learner</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="program">Programme interest</label>
+          <select id="program" name="program" required>
+            <option value="">Select programme</option>
+            <option>Music Classes</option><option>Art Classes</option>
+            <option>Daycare &amp; Tuition</option><option>Not sure yet</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="day">Preferred day</label>
+        <select id="day" name="day" required>
+          <option value="">Select a day</option>
+          <option>Weekday afternoon</option><option>Saturday</option><option>Sunday</option><option>Flexible</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" type="submit">Book Your Child's Free Trial</button>
+      <div class="form-result" id="formResult" role="status" aria-live="polite"></div>
+      <small>This opens WhatsApp with your details filled in. We'll reply to confirm the time.</small>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#home">
+        <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffc83d"/><path d="M26 18v22.5a6 6 0 1 1-4-5.6V16l22-4v22.5a6 6 0 1 1-4-5.6V15.6z" fill="#1d2455"/></svg>
+        <span>Tune<small>Music &amp; Art Centre</small></span>
+      </a>
+      <p style="margin-top:14px">Learn with joy. &copy; <span id="year">2026</span> Tune Music &amp; Art Centre, Kota Kemuning, Shah Alam. <a href="https://tunemusicart.com">tunemusicart.com</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="https://www.facebook.com/TuneMusicAndArtCentre/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/tunemusicandart/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@tunemusicandart" target="_blank" rel="noopener">YouTube</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="wa-float" href="#" data-wa="Hi Tune! I'd like to know more about your classes." aria-label="Chat with Tune on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.250-1.380A9.900 9.900 0 1 0 12.040 2zm5.800 14.060c-.24.68-1.420 1.300-1.960 1.380-.5.080-1.130.110-1.820-.110-.42-.130-.96-.310-1.650-.610-2.900-1.250-4.800-4.170-4.940-4.360-.14-.19-1.180-1.570-1.180-3 0-1.420.74-2.120 1-2.410.27-.29.580-.36.780-.36l.56.010c.18.010.42-.07.660.5.240.58.820 2 .890 2.150.07.140.12.320.02.510-.1.190-.14.310-.29.480-.14.170-.3.380-.43.510-.14.140-.29.300-.12.590.17.290.74 1.220 1.590 1.980 1.090.97 2.010 1.270 2.300 1.420.29.140.46.120.63-.07.170-.19.720-.84.910-1.130.19-.29.380-.24.640-.14.270.1 1.680.79 1.970.94.290.14.480.22.550.34.070.12.070.7-.17 1.380z"/></svg>
+  <span>Chat on WhatsApp</span>
+</a>
+
+<script>
+/* ===== CONFIG: edit these two lines ===== */
+var WHATSAPP_NUMBER = "601139348200"; /* Taken from the phone number on tunemusicart.com. Confirm it is WhatsApp-enabled; if not, replace it (digits only, with country code). */
+var PROGRAM_PREFILL = true;
+
+/* LIVE GOOGLE REVIEWS (Trustindex). In your Trustindex dashboard, open your widget, choose "Get code",
+   and copy ONLY the address inside src='...' of the <script> tag. Paste it between the quotes.
+   Leave empty to keep showing the fallback review cards. */
+var TRUSTINDEX_SCRIPT_SRC = "";
+
+/* Link for the "Read all our reviews on Google" button. Replace with your Google Business Profile
+   review link (Google Business Profile > "Get more reviews" > copy link). The default opens a Maps search. */
+var GOOGLE_REVIEWS_URL = "https://www.google.com/maps/search/?api=1&query=Tune+Music+%26+Art+Centre+Kota+Kemuning";
+/* ======================================== */
+
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* Logo: swap the placeholder for images/logo.svg, .png or .webp if one exists */
+  var slot = $("#logoSlot");
+  (function tryLogo(list){
+    if(!list.length) return;
+    var im = new Image();
+    im.alt = "Tune Music & Art Centre";
+    im.onload = function(){ slot.textContent = ""; slot.appendChild(im); slot.classList.add("has-logo"); };
+    im.onerror = function(){ tryLogo(list.slice(1)); };
+    im.src = list[0];
+  })(["images/logo.svg","images/logo.png","images/logo.webp"]);
+
+  /* Live Google reviews via Trustindex; fallback cards hide once the widget has rendered */
+  $("#allReviews").href = GOOGLE_REVIEWS_URL;
+  var live = $("#liveReviews"), fallback = $("#staticReviews");
+  if(TRUSTINDEX_SCRIPT_SRC){
+    var ti = document.createElement("script");
+    ti.src = TRUSTINDEX_SCRIPT_SRC; ti.async = true; ti.defer = true;
+    live.appendChild(ti);
+    new MutationObserver(function(){
+      if(live.children.length > 1){ fallback.style.display = "none"; }
+    }).observe(live, {childList:true, subtree:true});
+  }
+
+  /* Footer year */
+  $("#year").textContent = new Date().getFullYear();
+
+  /* Mobile menu */
+  var menuBtn = $("#menuBtn"), menu = $("#mobileMenu");
+  menuBtn.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open);
+  });
+  $$("#mobileMenu a").forEach(function(a){a.addEventListener("click", function(){menu.classList.remove("open");menuBtn.setAttribute("aria-expanded","false")})});
+
+  /* Image placeholders: if the file at data-img exists, swap it in. */
+  $$(".ph[data-img]").forEach(function(el){
+    var img = new Image();
+    img.onload = function(){ el.style.backgroundImage = "url('" + el.dataset.img + "')"; el.classList.add("has-img"); };
+    img.src = el.dataset.img;
+  });
+
+  /* Gallery filter */
+  var tabs = $$(".tab"), figs = $$("#galleryGrid figure");
+  tabs.forEach(function(t){
+    t.addEventListener("click", function(){
+      var f = t.dataset.filter;
+      tabs.forEach(function(x){x.setAttribute("aria-pressed", x===t)});
+      figs.forEach(function(fig){ fig.hidden = !(f==="all" || fig.dataset.cat===f); });
+    });
+  });
+
+  /* WhatsApp links */
+  function waUrl(msg){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
+  $$("[data-wa]").forEach(function(a){
+    a.href = waUrl(a.dataset.wa);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+
+  /* Service card links pre-select the programme */
+  $$("[data-interest]").forEach(function(a){
+    a.addEventListener("click", function(){
+      if(!PROGRAM_PREFILL) return;
+      var sel = $("#program");
+      for(var i=0;i<sel.options.length;i++){ if(sel.options[i].text === a.dataset.interest){ sel.selectedIndex = i; break; } }
+    });
+  });
+
+  /* Inquiry form -> WhatsApp message */
+  var form = $("#inquiryForm"), result = $("#formResult");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = form.elements, missing = [];
+    ["parentName","childAge","program","day"].forEach(function(n){
+      var ok = f[n].value.trim() !== "";
+      f[n].setAttribute("aria-invalid", !ok);
+      if(!ok) missing.push(n);
+    });
+    result.className = "form-result show";
+    if(missing.length){
+      result.textContent = "Please fill in your name, your child's age, a programme and a preferred day so we can set up the trial.";
+      f[missing[0]].focus();
+      return;
+    }
+    var msg = "Hi Tune! I'd like to book a free trial class.\n" +
+      "Name: " + f.parentName.value.trim() + "\n" +
+      "Child's age: " + f.childAge.value + "\n" +
+      "Programme: " + f.program.value + "\n" +
+      "Preferred day: " + f.day.value;
+    var url = waUrl(msg);
+    var w = null;
+    try { w = window.open(url, "_blank", "noopener"); } catch(err){}
+    result.innerHTML = 'Thank you, ' + f.parentName.value.trim().replace(/</g,"&lt;") + '! If WhatsApp did not open, <a href="' + url + '" target="_blank" rel="noopener">tap here to send your request</a>.';
+  });
+})();
+</script>
+</body>
+</html>
