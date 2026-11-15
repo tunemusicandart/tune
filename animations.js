@@ -142,7 +142,7 @@
     }
 
     /* Scrolling ribbon of programmes under the hero */
-    var words = ['Piano', 'Guitar', 'Ukulele', 'Violin', 'Drums', 'Drawing', 'Painting', 'Daycare', 'Tuition', 'Workshops', 'Exam prep'];
+    var words = ['Classical Piano', 'Contemporary Piano','Vocals','Electric Guitar', 'Acoustic Guitar', 'Ukulele', 'Violin', 'Drums', 'Drawing', 'Painting', 'Daycare', 'Tuition', 'Workshops', 'Exam prep'];
     var set = words.map(function (w) { return '<span class="fx-item">' + w + SVG.star + '</span>'; }).join('');
     var m = doc.createElement('div');
     m.className = 'fx-marquee';
