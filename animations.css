@@ -1,0 +1,135 @@
+/* =========================================================
+   Tune Music & Art Centre: animation pack (styles)
+   Pair with animations.js. Everything is inside the
+   "no-preference" query, so visitors who ask their device
+   for reduced motion get the calm, static site.
+   ========================================================= */
+@media (prefers-reduced-motion: no-preference){
+
+html,body{overflow-x:clip}
+
+/* ---------- Scroll progress bar + nav shadow ---------- */
+.fx-progress{position:fixed;top:0;left:0;width:100%;height:4px;z-index:100;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--sun),var(--coral),var(--teal));pointer-events:none}
+.nav{transition:box-shadow .3s ease}
+.nav.is-scrolled{box-shadow:0 8px 24px rgba(29,36,85,.12)}
+
+/* ---------- Background layers (floating shapes, blobs, staff) ---------- */
+.fx-host{position:relative;overflow:hidden}
+.fx-host>.wrap{position:relative;z-index:1}
+.fx-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;
+  transition:transform .3s ease-out;
+  transform:translate3d(calc(var(--mx,0)*-14px),calc(var(--my,0)*-10px),0)}
+
+.fx{position:absolute;left:var(--x);bottom:-80px;width:var(--s);height:var(--s);color:var(--c);opacity:0;
+  animation:fxUp var(--t) linear var(--dl) infinite;will-change:transform,opacity}
+.fx svg{width:100%;height:100%;display:block;overflow:visible}
+@keyframes fxUp{
+  0%{transform:translate3d(0,0,0) rotate(0deg);opacity:0}
+  8%{opacity:var(--o)}
+  50%{transform:translate3d(var(--sw),calc(var(--h)*-.5),0) rotate(calc(var(--r)*.5))}
+  92%{opacity:var(--o)}
+  100%{transform:translate3d(calc(var(--sw)*-.4),calc(var(--h)*-1),0) rotate(var(--r));opacity:0}
+}
+
+.fx-blob{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,var(--c),transparent 68%);opacity:.6;
+  animation:fxBlob var(--t) ease-in-out var(--dl) infinite alternate;will-change:transform}
+@keyframes fxBlob{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(var(--dx),var(--dy),0) scale(1.25)}}
+
+/* Music staff with notes drifting along it (Why section) */
+.fx-staff{position:absolute;left:0;right:0;bottom:26px;height:58px;pointer-events:none;
+  background:repeating-linear-gradient(to bottom,rgba(29,36,85,.13) 0 2px,transparent 2px 14px)}
+.fx-staff .fx-n{position:absolute;top:var(--y);left:-40px;width:26px;height:26px;color:var(--c);
+  animation:fxSlide var(--t) linear var(--dl) infinite}
+.fx-staff .fx-n svg{width:100%;height:100%;display:block;animation:fxBob 2.4s ease-in-out infinite}
+@keyframes fxSlide{from{transform:translateX(0)}to{transform:translateX(calc(100vw + 80px))}}
+
+/* ---------- Hero: page-load sequence ---------- */
+.hero-tag,.hero .sub,.hero-ctas,.hero-note{animation:fxRise .8s cubic-bezier(.2,.8,.2,1) backwards}
+.hero-tag{animation-delay:.05s}
+.hero .sub{animation-delay:.6s}
+.hero-ctas{animation-delay:.75s}
+.hero-note{animation-delay:.9s}
+.showcase{animation:fxPop .95s cubic-bezier(.2,.8,.2,1) .3s backwards}
+@keyframes fxRise{from{opacity:0;transform:translateY(26px)}}
+@keyframes fxPop{from{opacity:0;transform:translateY(34px) scale(.94) rotate(-2deg)}}
+
+.fx-word{display:inline-block;animation:fxWord .8s cubic-bezier(.2,.9,.25,1.2) backwards;animation-delay:calc(var(--i)*110ms + 150ms)}
+@keyframes fxWord{from{opacity:0;transform:translateY(60%) rotate(4deg)}}
+.hero h1 .hl{background-size:100% 100%;background-repeat:no-repeat;background-position:left bottom}
+.hero h1 .hl.fx-word{animation:fxWord .8s cubic-bezier(.2,.9,.25,1.2) backwards calc(var(--i)*110ms + 150ms),
+                               fxUnder .9s ease-out 1.1s backwards}
+@keyframes fxUnder{from{background-size:0% 100%}}
+
+/* Hero: drifting colour circles, tilting photo frame, bobbing stickers */
+.hero::before{animation:fxDrift 18s ease-in-out infinite alternate}
+.hero::after{animation:fxDrift 22s ease-in-out -6s infinite alternate-reverse}
+@keyframes fxDrift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-40px,30px,0) scale(1.12)}}
+.frame{transform:rotate(1.6deg) perspective(1000px) rotateY(calc(var(--mx,0)*7deg)) rotateX(calc(var(--my,0)*-7deg));
+  transition:transform .2s ease-out}
+.sticker{animation:fxBob 4.5s ease-in-out infinite}
+.sticker.s2{animation-duration:5.5s;animation-delay:-2s}
+@keyframes fxBob{0%,100%{translate:0 0}50%{translate:0 -9px}}
+
+/* Equalizer next to the hero tag */
+.fx-eq{display:inline-flex;align-items:flex-end;gap:2px;height:14px;margin-left:2px}
+.fx-eq i{display:block;width:3px;height:100%;border-radius:2px;background:var(--coral);transform-origin:bottom;animation:fxEq 1s ease-in-out infinite}
+.fx-eq i:nth-child(2){animation-delay:-.35s;background:var(--teal)}
+.fx-eq i:nth-child(3){animation-delay:-.7s;background:var(--sun-deep)}
+.fx-eq i:nth-child(4){animation-delay:-.15s}
+@keyframes fxEq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+
+/* ---------- Scrolling ribbon between hero and reviews ---------- */
+.fx-marquee{position:relative;z-index:2;width:104%;margin:-14px -2% 26px;background:var(--sun);color:var(--ink);
+  border-block:3px solid var(--ink);overflow:hidden;transform:rotate(-1.2deg)}
+.fx-track{display:flex;width:max-content;padding-block:12px;animation:fxMarquee 42s linear infinite}
+.fx-marquee:hover .fx-track{animation-play-state:paused}
+.fx-item{display:inline-flex;align-items:center;gap:26px;padding-right:26px;font-family:var(--font-display);font-weight:600;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.fx-item svg{width:18px;height:18px;flex:none;color:var(--coral);animation:fxSpin 6s linear infinite}
+@keyframes fxMarquee{to{transform:translateX(-50%)}}
+@keyframes fxSpin{to{transform:rotate(360deg)}}
+
+/* ---------- Scroll reveal ---------- */
+.fx-on .fx-reveal:not(.in){opacity:0}
+.fx-reveal.in{animation:fxRise .75s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:var(--d,0ms)}
+
+/* ---------- Buttons ---------- */
+.btn-primary{position:relative;overflow:hidden;isolation:isolate}
+.btn-primary::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.6) 50%,transparent 70%);transform:translateX(-120%)}
+.btn-primary:hover::after{transform:translateX(120%);transition:transform .7s ease}
+.hero-ctas .btn-primary::after{animation:fxShine 4.5s ease-in-out 1.8s infinite}
+@keyframes fxShine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+
+.wa-float::before{content:"";position:absolute;inset:-2px;border-radius:inherit;border:2px solid #128c4a;pointer-events:none;animation:fxPulse 2.6s ease-out infinite}
+@keyframes fxPulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35,1.65);opacity:0}}
+
+/* ---------- Cards, value props, gallery ---------- */
+.card .ph{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.card:hover .ph{transform:scale(1.04) rotate(-.5deg)}
+.card:hover .chip{animation:fxBounce .6s ease}
+@keyframes fxBounce{0%,100%{transform:translateY(0)}35%{transform:translateY(-7px)}65%{transform:translateY(0)}80%{transform:translateY(-3px)}}
+
+.why{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.why:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(29,36,85,.12);border-color:var(--ink)}
+.why:hover .icon{animation:fxWiggle .7s ease}
+@keyframes fxWiggle{0%,100%{transform:rotate(0)}20%{transform:rotate(-14deg) scale(1.08)}45%{transform:rotate(12deg) scale(1.08)}70%{transform:rotate(-6deg)}}
+
+.grid .ph{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease}
+.grid .ph:hover{transform:translateY(-6px) rotate(-.6deg) scale(1.02);box-shadow:0 18px 36px rgba(29,36,85,.22);z-index:2}
+.tab{transition:transform .2s ease,background .2s ease,color .2s ease}
+.tab:hover{transform:translateY(-3px)}
+
+.workshops .wchips li{transition:transform .2s ease,background .2s ease}
+.workshops .wchips li:hover{transform:translateY(-3px) rotate(-2deg);background:rgba(255,255,255,.14)}
+
+/* ---------- Click sparkles ---------- */
+.fx-p{position:fixed;width:var(--s,16px);height:var(--s,16px);margin:-8px 0 0 -8px;color:var(--c);pointer-events:none;z-index:9999;
+  animation:fxBurst .85s cubic-bezier(.1,.7,.3,1) forwards}
+.fx-p svg{width:100%;height:100%;display:block}
+@keyframes fxBurst{
+  from{transform:translate(0,0) scale(.3) rotate(0deg);opacity:1}
+  to{transform:translate(var(--dx),var(--dy)) scale(1) rotate(var(--r));opacity:0}
+}
+
+}
