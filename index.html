@@ -12,7 +12,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"EducationalOrganization","name":"Tune Music & Art Centre","url":"https://tunemusicart.com/","description":"Music classes, art classes, daycare and tuition in Kota Kemuning, Shah Alam.","telephone":"+601139348200","email":"tunemusicandart@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1-13-2, Jalan Anggerik Vanilla X 31/X","addressLocality":"Kota Kemuning, Shah Alam","addressRegion":"Selangor","postalCode":"40460","addressCountry":"MY"},"sameAs":["https://www.facebook.com/TuneMusicAndArtCentre/","https://www.instagram.com/tunemusicandart/","https://www.youtube.com/@tunemusicandart"]}
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ffc83d'/%3E%3Cpath d='M26 18v22.5a6 6 0 1 1-4-5.6V16l22-4v22.5a6 6 0 1 1-4-5.6V15.6z' fill='%231d2455'/%3E%3C/svg%3E">
+<link rel="icon" href="/images/logo1.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -144,6 +144,9 @@ section{padding-block:clamp(56px,9vw,104px)}
 .trust-reviews .btn-ghost{color:#fff;border-color:#fff}
 .trust-reviews .btn-ghost:hover{background:#fff;color:var(--ink)}
 .widget-card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:12px;min-width:0}
+.trust-photo{width:100%}
+.trust-photo .ph{aspect-ratio:16/9;border-radius:14px;border:2px solid rgba(255,255,255,.4);background-position:center 40%}
+@media(max-width:700px){.trust-photo .ph{aspect-ratio:16/9}}
 
 /* Services */
 .services{background:var(--surface)}
@@ -338,9 +341,17 @@ footer.site a:hover{text-decoration:underline}
 </section>
 
 <!-- TRUST STRIP -->
+ 
 <div class="trust" aria-label="Customer rating">
   <div class="wrap">
-    <p class="claim">What Kota Kemuning parents are saying</p>
+    <div class="trust-reviews-head">
+      <div class="trust-photo">
+        <div class="ph" data-img="images/reviews-strip.jpg" data-tone="music" role="img" aria-label="Students at a Tune recital">
+          <span class="ph-label">Photo: recital or class (images/reviews-strip.jpg)</span>
+        </div>
+      </div>
+    </div>
+    <p class="claim" style="text-align: center;">What Kota Kemuning parents are saying</p>
     <div class="trust-reviews">
       <div class="widget-card">
         <!-- Elfsight Google Reviews | Untitled Google Reviews -->
