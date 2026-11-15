@@ -198,7 +198,14 @@ section{padding-block:clamp(56px,9vw,104px)}
 .gallery-note{margin-top:22px;font-size:.92rem;color:var(--ink-soft)}
 .grid{grid-auto-flow:dense}
 .grid .wide{grid-column:span 2;aspect-ratio:2/1}
+.grid{display:block;column-count:2;column-gap:16px}
+@media(min-width:860px){.grid{column-count:3}}
+.grid figure{margin:0 0 16px;break-inside:avoid;display:block}
+.grid figure[hidden]{display:none}
+.grid .ph{aspect-ratio:4/3}
 @media(min-width:860px){.grid .wide{aspect-ratio:auto}}
+.grid.filtered .tall{grid-row:auto;aspect-ratio:3/4;min-height:0}
+.grid.filtered .wide{aspect-ratio:2/1}
 
 /* Testimonials */
 .quotes{display:grid;gap:20px}
@@ -470,8 +477,11 @@ footer.site a:hover{text-decoration:underline}
       <button class="tab" data-filter="work" aria-pressed="false">Student Artwork</button>
     </div>
     <div class="grid" id="galleryGrid">
-      <figure><div class="ph tall" data-img="images/tunelocation.jpg" data-tone="music" role="img" aria-label="Piano room"><span class="ph-label">Tune location</span></div></figure>
+      <figure><div class="ph full" data-img="images/tunelocation.jpg" data-tone="music" role="img" aria-label="tunelocation"><span class="ph-label">Tune location</span></div></figure>
+      <figure><div class="ph wide" data-img="images/hallway.jpg" data-tone="music" role="img" aria-label="hallway"><span class="ph-label">Tune hallway</span></div></figure>
+      <figure><div class="ph wide" data-img="images/hallway3.jpg" data-tone="music" role="img" aria-label="hallway1"><span class="ph-label">Tune hallway 1</span></div></figure>
       <figure data-cat="music"><div class="ph" data-img="images/gallery-piano.jpg" data-tone="music" role="img" aria-label="Piano room"><span class="ph-label">Piano room</span></div></figure>
+      <figure data-cat="music"><div class="ph wide" data-img="images/gallery-drum.png" data-tone="music" role="img" aria-label="Piano room"><span class="ph-label">Piano room</span></div></figure>
       <figure data-cat="art"><div class="ph" data-img="images/gallery-art-studio.jpg" data-tone="art" role="img" aria-label="Art studio"><span class="ph-label">Art studio</span></div></figure>
       <figure data-cat="art"><div class="ph tall" data-img="images/gallery-art-wall.jpg" data-tone="art" role="img" aria-label="Art studio"><span class="ph-label">Art studio wall</span></div></figure>
       <figure data-cat="care"><div class="ph wide" data-img="images/gallery-homework-zone.jpg" data-tone="care" role="img" aria-label="Homework and tuition room"><span class="ph-label">Homework &amp; tuition room</span></div></figure>
@@ -661,7 +671,11 @@ var GOOGLE_REVIEWS_URL = "https://www.google.com/maps/search/?api=1&query=Tune+M
     (function tryNext(exts){
       if(!exts.length) return;
       var img = new Image();
-      img.onload = function(){ el.style.backgroundImage = "url('" + img.src + "')"; el.classList.add("has-img"); };
+            img.onload = function(){
+        el.style.backgroundImage = "url('" + img.src + "')";
+        el.classList.add("has-img");
+        if(el.closest("#galleryGrid")){ el.style.aspectRatio = img.naturalWidth + " / " + img.naturalHeight; }
+      };
       img.onerror = function(){ tryNext(exts.slice(1)); };
       img.src = base + "." + exts[0];
     })(["jpg","jpeg","png","webp","JPG","PNG"]);
@@ -672,6 +686,7 @@ var GOOGLE_REVIEWS_URL = "https://www.google.com/maps/search/?api=1&query=Tune+M
   tabs.forEach(function(t){
     t.addEventListener("click", function(){
       var f = t.dataset.filter;
+      $("#galleryGrid").classList.toggle("filtered", f !== "all");   
       tabs.forEach(function(x){x.setAttribute("aria-pressed", x===t)});
       figs.forEach(function(fig){ fig.hidden = !(f==="all" || fig.dataset.cat===f); });
     });
