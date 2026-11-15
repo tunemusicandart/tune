@@ -196,6 +196,9 @@ section{padding-block:clamp(56px,9vw,104px)}
 .grid figure[hidden]{display:none}
 .grid figure{margin:0;display:contents}
 .gallery-note{margin-top:22px;font-size:.92rem;color:var(--ink-soft)}
+.grid{grid-auto-flow:dense}
+.grid .wide{grid-column:span 2;aspect-ratio:2/1}
+@media(min-width:860px){.grid .wide{aspect-ratio:auto}}
 
 /* Testimonials */
 .quotes{display:grid;gap:20px}
@@ -467,13 +470,16 @@ footer.site a:hover{text-decoration:underline}
       <button class="tab" data-filter="work" aria-pressed="false">Student Artwork</button>
     </div>
     <div class="grid" id="galleryGrid">
+      <figure><div class="ph tall" data-img="images/tunelocation.jpg" data-tone="music" role="img" aria-label="Piano room"><span class="ph-label">Tune location</span></div></figure>
       <figure data-cat="music"><div class="ph" data-img="images/gallery-piano.jpg" data-tone="music" role="img" aria-label="Piano room"><span class="ph-label">Piano room</span></div></figure>
       <figure data-cat="art"><div class="ph" data-img="images/gallery-art-studio.jpg" data-tone="art" role="img" aria-label="Art studio"><span class="ph-label">Art studio</span></div></figure>
-      <figure data-cat="care"><div class="ph" data-img="images/gallery-homework-zone.jpg" data-tone="care" role="img" aria-label="Homework and tuition room"><span class="ph-label">Homework &amp; tuition room</span></div></figure>
+      <figure data-cat="art"><div class="ph tall" data-img="images/gallery-art-wall.jpg" data-tone="art" role="img" aria-label="Art studio"><span class="ph-label">Art studio wall</span></div></figure>
+      <figure data-cat="care"><div class="ph wide" data-img="images/gallery-homework-zone.jpg" data-tone="care" role="img" aria-label="Homework and tuition room"><span class="ph-label">Homework &amp; tuition room</span></div></figure>
       <figure data-cat="work"><div class="ph" data-img="images/gallery-artwork-1.jpg" data-tone="work" role="img" aria-label="Student drawing"><span class="ph-label">Student drawing</span></div></figure>
       <figure data-cat="music"><div class="ph" data-img="images/service-music.jpg" data-tone="music" role="img" aria-label="Drum room"><span class="ph-label">Drum room</span></div></figure>
-      <figure data-cat="art"><div class="ph" data-img="images/gallery-painting-corner.jpg" data-tone="art" role="img" aria-label="Painting corner"><span class="ph-label">Painting corner</span></div></figure>
-      <figure data-cat="care"><div class="ph" data-img="images/gallery-daycare-play.jpg" data-tone="care" role="img" aria-label="Daycare activity area"><span class="ph-label">Daycare activity area</span></div></figure>
+      <figure data-cat="music"><div class="ph" data-img="images/gallery-guitar.jpg" data-tone="music" role="img" aria-label="Guitar room"><span class="ph-label">Guitar room</span></div></figure>
+      <figure data-cat="art"><div class="ph wide" data-img="images/gallery-painting-corner.jpg" data-tone="art" role="img" aria-label="Painting corner"><span class="ph-label">Painting corner</span></div></figure>
+      <figure data-cat="care"><div class="ph tall" data-img="images/gallery-daycare-play.jpg" data-tone="care" role="img" aria-label="Daycare activity area"><span class="ph-label">Daycare activity area</span></div></figure>
       <figure data-cat="work"><div class="ph" data-img="images/gallery-artwork-2.jpg" data-tone="work" role="img" aria-label="Student painting"><span class="ph-label">Student painting</span></div></figure>
     </div>
     <p class="gallery-note">Want to see the rooms in person? Book a free trial and we'll show you around.</p>
